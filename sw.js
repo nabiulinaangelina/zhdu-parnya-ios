@@ -1,4 +1,4 @@
-const CACHE_NAME = 'zhdu-parnya-shell-v3';
+const CACHE_NAME = 'zhdu-parnya-shell-v4';
 const APP_FILES = [
   './',
   './index.html',
